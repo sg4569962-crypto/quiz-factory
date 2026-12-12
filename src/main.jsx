@@ -8,7 +8,7 @@ import { resetAdapt } from './storage.js'
 import './App.css'
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
+  <BrowserRouter basename={import.meta.env.BASE_URL}>
     <header>
       <Link to="/">Фабрика опросников</Link>
       <button onClick={() => { if (confirm('Сбросить уровни и статистику? Опросники и правки останутся.')) { resetAdapt(); location.reload() } }}>Сбросить адаптацию</button>
